@@ -184,7 +184,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: AudioProConfigEntry) -> 
 
     entry.runtime_data = AudioProRuntimeData(coordinator=coordinator, client=client)
     _register_services(hass)
-    await hass.config_entries.async_forward_entry_set_ups(entry, PLATFORMS)
+    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     return True
 
 
