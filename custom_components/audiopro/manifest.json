@@ -1,6 +1,7 @@
 {
   "domain": "audiopro",
   "name": "AudioPro",
+  "categories": ["media_entertainment.speakers_audio"],
   "codeowners": ["@jonatanpolak"],
   "config_flow": true,
   "dependencies": ["http"],
@@ -10,7 +11,7 @@
   "issue_tracker": "https://github.com/jonatanpolak/ha-audiopro/issues",
   "loggers": ["custom_components.audiopro"],
   "requirements": [],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "zeroconf": [
     {
       "type": "_linkplay._tcp.local."

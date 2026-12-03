@@ -1,6 +1,6 @@
 [project]
 name = "ha-audiopro"
-version = "1.0.0"
+version = "1.0.1"
 description = "Home Assistant custom integration for AudioPro / LinkPlay speakers with hardware MCU DSP/EQ over TCP 8899"
 requires-python = ">=3.12"
 
