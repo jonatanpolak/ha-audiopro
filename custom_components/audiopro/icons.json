@@ -1,0 +1,56 @@
+{
+  "entity": {
+    "number": {
+      "bass": {
+        "default": "mdi:equalizer"
+      },
+      "treble": {
+        "default": "mdi:sine-wave"
+      },
+      "sleep_timer": {
+        "default": "mdi:timer-outline"
+      }
+    },
+    "select": {
+      "channel_mode": {
+        "default": "mdi:speaker-multiple"
+      },
+      "eq_preset": {
+        "default": "mdi:tune-vertical"
+      }
+    },
+    "button": {
+      "hardware_preset": {
+        "default": "mdi:numeric-box-outline"
+      },
+      "cancel_sleep_timer": {
+        "default": "mdi:timer-off-outline"
+      },
+      "timesync": {
+        "default": "mdi:clock-sync"
+      }
+    },
+    "sensor": {
+      "active_source": {
+        "default": "mdi:audio-input-rca"
+      },
+      "sleep_timer_remaining": {
+        "default": "mdi:timer-sand"
+      },
+      "eq_backend": {
+        "default": "mdi:chip"
+      },
+      "mcu_virtual_surround": {
+        "default": "mdi:surround-sound"
+      },
+      "mcu_sub_level": {
+        "default": "mdi:speaker-wireless"
+      }
+    },
+    "binary_sensor": {
+      "mcu_midnight_mode": {
+        "default": "mdi:weather-night"
+      }
+    }
+  }
+}

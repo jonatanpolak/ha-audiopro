@@ -1,0 +1,72 @@
+play_preset:
+  name: Play preset
+  description: Trigger one of the speaker's hardware preset slots (1-10).
+  fields:
+    entry_id:
+      name: Config entry ID
+      description: Optional config entry ID when multiple AudioPro speakers exist.
+      required: false
+      selector:
+        text:
+    preset:
+      name: Preset number
+      description: Preset slot number (1-10).
+      required: true
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 10
+          mode: box
+
+set_sleep_timer:
+  name: Set sleep timer
+  description: Configure automatic standby timer in minutes (0 disables).
+  fields:
+    entry_id:
+      name: Config entry ID
+      required: false
+      selector:
+        text:
+    minutes:
+      name: Minutes
+      required: true
+      default: 30
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: 5
+          unit_of_measurement: min
+          mode: box
+
+set_device_name:
+  name: Set device name
+  description: Rename the speaker over UPnP RenderingControl:1#SetDeviceName.
+  fields:
+    entry_id:
+      name: Config entry ID
+      required: false
+      selector:
+        text:
+    name:
+      name: Name
+      required: true
+      selector:
+        text:
+
+send_http_command:
+  name: Send LinkPlay HTTP command
+  description: Send a raw command to /httpapi.asp?command=...
+  fields:
+    entry_id:
+      name: Config entry ID
+      required: false
+      selector:
+        text:
+    command:
+      name: Command
+      required: true
+      example: "setPlayerCmd:switchmode:HDMI"
+      selector:
+        text:

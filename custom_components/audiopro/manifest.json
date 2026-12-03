@@ -1,0 +1,19 @@
+{
+  "domain": "audiopro",
+  "name": "AudioPro",
+  "codeowners": ["@jonatanpolak"],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://github.com/jonatanpolak/ha-audiopro",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/jonatanpolak/ha-audiopro/issues",
+  "loggers": ["custom_components.audiopro"],
+  "requirements": [],
+  "version": "1.0.0",
+  "zeroconf": [
+    {
+      "type": "_linkplay._tcp.local."
+    }
+  ]
+}

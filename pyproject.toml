@@ -1,0 +1,15 @@
+[project]
+name = "ha-audiopro"
+version = "1.0.0"
+description = "Home Assistant custom integration for AudioPro / LinkPlay speakers with hardware MCU DSP/EQ over TCP 8899"
+requires-python = ">=3.12"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

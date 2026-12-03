@@ -1,0 +1,143 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect AudioPro Speaker",
+        "description": "Enter the IP address and ports for your AudioPro / LinkPlay speaker.",
+        "data": {
+          "host": "Host IP address",
+          "name": "Speaker name (optional)",
+          "http_port": "LinkPlay HTTP port",
+          "upnp_port": "UPnP SOAP port",
+          "uart_port": "MCU UART passthrough TCP port (0 to disable)"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Discovered AudioPro Speaker",
+        "description": "Do you want to add {name} ({host}) to Home Assistant?"
+      },
+      "reconfigure": {
+        "title": "Reconfigure AudioPro Speaker",
+        "description": "Update IP address or communication ports.",
+        "data": {
+          "host": "Host IP address",
+          "http_port": "LinkPlay HTTP port",
+          "upnp_port": "UPnP SOAP port",
+          "uart_port": "MCU UART passthrough TCP port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the AudioPro speaker.",
+      "invalid_input": "Invalid configuration value.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "Speaker is already configured.",
+      "cannot_connect": "Failed to connect to discovered speaker.",
+      "unique_id_mismatch": "Device identity does not match existing entry."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "AudioPro options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "upnp_port": "UPnP SOAP port",
+          "uart_port": "MCU UART passthrough TCP port"
+        }
+      }
+    }
+  },
+  "entity": {
+    "number": {
+      "bass": {
+        "name": "Bass"
+      },
+      "treble": {
+        "name": "Treble"
+      },
+      "sleep_timer": {
+        "name": "Sleep timer"
+      }
+    },
+    "select": {
+      "channel_mode": {
+        "name": "Channel mode",
+        "state": {
+          "stereo": "Stereo",
+          "left": "Left",
+          "right": "Right"
+        }
+      },
+      "eq_preset": {
+        "name": "EQ preset",
+        "state": {
+          "flat": "Flat",
+          "classic": "Classic",
+          "pop": "Pop",
+          "jazz": "Jazz",
+          "vocal": "Vocal",
+          "custom": "Custom"
+        }
+      }
+    },
+    "button": {
+      "hardware_preset": {
+        "name": "Preset {number}"
+      },
+      "cancel_sleep_timer": {
+        "name": "Cancel sleep timer"
+      },
+      "timesync": {
+        "name": "Sync clock"
+      },
+      "reboot": {
+        "name": "Reboot"
+      }
+    },
+    "sensor": {
+      "active_source": {
+        "name": "Active input",
+        "state": {
+          "wifi": "Wi-Fi",
+          "line_in": "AUX / Line-In",
+          "bluetooth": "Bluetooth",
+          "optical": "Optical",
+          "hdmi_arc": "HDMI ARC",
+          "coaxial": "Coaxial",
+          "usb": "USB",
+          "airplay": "AirPlay",
+          "spotify": "Spotify Connect",
+          "dlna": "DLNA / UPnP"
+        }
+      },
+      "sleep_timer_remaining": {
+        "name": "Sleep timer remaining"
+      },
+      "eq_backend": {
+        "name": "EQ backend",
+        "state": {
+          "mcu_passthrough": "MCU DSP (TCP 8899)",
+          "http_linkplay": "LinkPlay HTTP",
+          "unknown": "Unknown"
+        }
+      },
+      "mcu_virtual_surround": {
+        "name": "Virtual surround"
+      },
+      "mcu_sub_level": {
+        "name": "Subwoofer level"
+      },
+      "wifi_rssi": {
+        "name": "Wi-Fi signal"
+      }
+    },
+    "binary_sensor": {
+      "mcu_midnight_mode": {
+        "name": "Midnight mode"
+      }
+    }
+  }
+}
